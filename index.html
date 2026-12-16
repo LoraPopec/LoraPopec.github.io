@@ -250,6 +250,176 @@
             border-radius: 8px;
             font-size: 15px;
         }
+         .form-group button {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+        }
 
-</style>
+        footer {
+            background-color: var(--dukat-plava);
+            color: var(--bijela);
+            text-align: center;
+            padding: 30px 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        @media (max-width: 650px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+            .hero h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Dukat</a>
+            <ul class="nav-links">
+                <li><a href="#proizvodi">Proizvodi</a></li>
+                <li><a href="#recepti">Recepti</a></li>
+                <li><a href="#o-nama">O nama</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="hero">
+        <h1>Svježina i kvaliteta u svakoj kapi</h1>
+        <p>Već više od 110 godina donosimo najbolje mliječne proizvode na stolove diljem Hrvatske.</p>
+        <a href="#proizvodi" class="btn">Istraži proizvode</a>
+    </div>
+
+    <section id="proizvodi">
+        <h2 class="section-title">Naši najpoznatiji proizvodi</h2>
+        <p class="section-subtitle">Od svježeg mlijeka do omiljenih jogurta i sireva</p>
+
+        <div class="grid">
+            <div class="card">
+                <div class="card-icon"></div>
+                <h3>Svježe mlijeko</h3>
+                <p>100% hrvatsko mlijeko s domaćih farmi, bogato kalcijem i vitaminima za zdrav početak dana.</p>
+                <span class="badge">3,2% m.m.</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"></div>
+                <h3>Tekući jogurt</h3>
+                <p>Kremast, osvježavajući i blag — savršen uz doručak, pecivo ili kao lagani međuobrok.</p>
+                <span class="badge">2,8% m.m.</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icon"></div>
+                <h3>Čokoladno mlijeko</h3>
+                <p>Omiljena poslastica svih generacija napravljena od najfinijeg kakaa i kvalitetnog mlijeka.</p>
+                <span class="badge">Klasik</span>
+            </div>
+
+          <div class="card">
+                <div class="card-icon"></div>
+                <h3>Sirela sirevi</h3>
+                <p>Tradicionalna receptura i vrhunska kvaliteta tvrdih i polutvrdih sireva za svaku priliku.</p>
+                <span class="badge">Podravec &amp; Gauda</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="recepti" style="padding-top: 10px;">
+        <h2 class="section-title">Ideje za brze recepte</h2>
+        <p class="section-subtitle">Inspiracija za ukusne obroke uz Dukat proizvode</p>
+
+        <div class="grid">
+            <div class="card" style="border-top-color: var(--dukat-plava);">
+                <div class="card-icon"></div>
+                <h3>Mekane palačinke</h3>
+                <p>Pripremite savršeno glatku smjesu uz Dukat svježe mlijeko i malo maslaca za nezaboravan desert.</p>
+                <span class="badge" style="background-color: var(--dukat-crvena);">20 min</span>
+            </div>
+
+            <div class="card" style="border-top-color: var(--dukat-plava);">
+                <div class="card-icon"></div>
+                <h3>Voćni smoothie</h3>
+                <p>Izmiksajte Dukat tekući jogurt, svježe jagode, bananu i žličicu meda za brzu energiju.</p>
+                <span class="badge" style="background-color: var(--dukat-crvena);">5 min</span>
+            </div>
+
+            <div class="card" style="border-top-color: var(--dukat-plava);">
+                <div class="card-icon"></div>
+                <h3>Kremasta tjestenina</h3>
+                <p>Brzo vrhnje za kuhanje i naribani Sirela sir pretvaraju običnu tjesteninu u vrhunski ručak.</p>
+                <span class="badge" style="background-color: var(--dukat-crvena);">15 min</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="about-bg" id="o-nama">
+        <section>
+            <div class="about-box">
+                <div class="about-text">
+                    <h2>Tradicija od 1912. godine</h2>
+                    <p>Dukat je vodeći hrvatski otkupljivač mlijeka i proizvođač mliječnih proizvoda. Surađujemo s tisućama domaćih farmera kako bismo osigurali najvišu kvalitetu i svježinu svakog proizvoda koji dolazi do vašeg doma.</p>
+                    <br>
+                    <p>Naša misija je poticati zdrave prehrambene navike i brinuti o održivom razvoju i očuvanju okoliša.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <span>110+</span>
+                        Godina tradicije
+                    </div>
+                    <div class="stat-box">
+                        <span>100%</span>
+                        Domaće mlijeko
+                    </div>
+                    <div class="stat-box">
+                        <span>200+</span>
+                        Različitih proizvoda
+                    </div>
+                    <div class="stat-box">
+                        <span>1.</span>
+                        Mjesto u Hrvatskoj
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section id="kontakt">
+        <h2 class="section-title">Kontaktirajte nas</h2>
+        <p class="section-subtitle">Imate pitanje ili prijedlog? Pošaljite nam poruku!</p>
+
+        <form class="contact-form" onsubmit="alert('Hvala na poruci! Vaš upit je uspješno poslan.'); return false;">
+            <div class="form-group">
+                <label for="ime">Ime i prezime</label>
+                <input type="text" id="ime" placeholder="Unesite svoje ime" required>
+            </div>
+            <div class="form-group">
+                <label for="email">E-mail adresa</label>
+                <input type="email" id="email" placeholder="ime.prezime@email.com" required>
+            </div>
+            <div class="form-group">
+                <label for="poruka">Vaša poruka</label>
+                <textarea id="poruka" rows="4" placeholder="Napišite svoje pitanje..." required></textarea>
+            </div>
+            <div class="form-group">
+                <button type="submit" class="btn">Pošalji poruku</button>
+            </div>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Dukat mliječna industrija d.d. | </p>
+    </footer>
+
+</body>
 </html>
